@@ -773,8 +773,20 @@
         border: 1px solid rgba(74, 144, 226, 0.12);
       }
 
-      .showcase-info {
-        padding: 28px 24px;
+  .showcase-image.has-photo::after {
+  display: none;
+  }
+
+  .showcase-image.has-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  }
+
+  .showcase-info {
+  padding: 28px 24px;
       }
 
       .showcase-tag {
@@ -1389,7 +1401,7 @@
 
             <!-- Project 7 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/banking-with-barriers.png" alt="Banking with Barriers tablet interface with withdraw, deposit and transfer options" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Web App</span>
                 <h3>Banking with Barriers</h3>
@@ -1403,7 +1415,7 @@
 
             <!-- Project 8 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/beyond-the-tap.png" alt="Beyond the Tap case study, Designing for Independence" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Web App</span>
                 <h3>Beyond the Tap</h3>
@@ -1417,7 +1429,7 @@
 
             <!-- Project 9 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/antibiotic-bottle.png" alt="Antibiotic bottle redesign with oral suspension label" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Product Design</span>
                 <h3>Antibiotic Bottle Redesign</h3>
@@ -1431,7 +1443,7 @@
 
             <!-- Project 10 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/brochure-design.png" alt="Tri-fold brochure mockup" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Graphic Design</span>
                 <h3>Brochure Design</h3>
@@ -1445,7 +1457,7 @@
 
             <!-- Project 11 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/logo-design.png" alt="Logo design exploration board with geometric marks" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Graphic Design</span>
                 <h3>Logo Design</h3>
@@ -1459,7 +1471,7 @@
 
             <!-- Project 12 -->
             <article class="project-showcase">
-              <div class="showcase-image" style="background: linear-gradient(135deg, #e6f0ff 0%, #f3f6fa 100%);"></div>
+              <div class="showcase-image has-photo"><img src="images/ux-writing.png" alt="Wireframes and microcopy on a UX writer's desk" loading="lazy"></div>
               <div class="showcase-info">
                 <span class="showcase-tag">Content</span>
                 <h3>UX Writing</h3>
